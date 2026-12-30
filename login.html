@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>إبصار، تسجيل الدخول</title>
+<link rel="icon" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#F3F8F7}h1,h2,p{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer}
+.a{--bg:#F3F8F7;--s:#fff;--s2:#F5FAFA;--ink:#0E2A2C;--mut:#52696C;--p:#0F766E;--on:#fff;--soft:#E0F2F1;--ln:#D9E8E7;--ed:#8AA3A5;--bad:#B42323;--badb:#FCEEEE;--good:#1B7A4F;direction:rtl;font-family:Cairo,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--bg);min-height:100vh;display:grid;font-variant-numeric:tabular-nums}
+.a.dk{--bg:#0A1B1D;--s:#12292C;--s2:#173438;--ink:#E8F5F4;--mut:#9DBABC;--p:#5FD0D4;--on:#06201F;--soft:#17393C;--ln:#24464A;--ed:#6F8E91;--bad:#FF9A9A;--badb:#3A2022;--good:#6FE3AC}
+.a :focus-visible{outline:2px solid var(--p);outline-offset:2px}
+.lg{display:flex;align-items:center;justify-content:center;gap:10px;font-size:26px;font-weight:700}.lg svg{fill:var(--p)}
+.fm{display:flex;flex-direction:column;min-height:100vh;padding:20px 28px 28px}
+.tp{display:flex;align-items:center;min-height:44px}.tp>*:last-child{margin-inline-start:auto}
+.ib{width:44px;height:44px;border:0;border-radius:10px;background:none;display:grid;place-items:center;transition:background .15s}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wr{width:100%;max-width:440px;margin:auto;padding:8px 0 64px;display:grid;gap:22px}.bd{background:var(--s);border:1px solid var(--ln);border-radius:14px;padding:30px 32px 28px;display:grid;gap:18px;animation:up .24s cubic-bezier(.23,1,.32,1)}
+@keyframes up{from{transform:translateY(10px);opacity:0}}@keyframes no{25%{transform:translateX(6px)}75%{transform:translateX(-6px)}}
+h1{font-size:25px;font-weight:700;line-height:1.45}.m{color:var(--mut)}.good{color:var(--good)}.sm{font-size:14px}
+.fd{display:block}.fd>span,.fl{display:block;font-weight:600;margin-bottom:5px}
+.in{width:100%;min-height:52px;border:1px solid var(--ed);border-radius:10px;background:var(--s);padding:0 14px;font-size:16px;transition:border-color .15s}.in:focus{border-color:var(--p)}.in.x{border-color:var(--bad)}.in[readonly]{background:var(--s2);border-color:var(--ln);color:var(--mut)}.a ::placeholder{color:var(--mut);opacity:1}
+.pw{position:relative}.pw .in{padding-left:84px}.pw button{position:absolute;left:6px;top:6px;height:40px;padding:0 10px;border:0;border-radius:8px;background:none;color:var(--p);font-weight:600}
+.er{color:var(--bad);font-weight:600;font-size:15px;margin-top:5px}.al{background:var(--badb);border-radius:10px;padding:12px 16px;line-height:1.7}.al b{color:var(--bad);display:block}
+.bt{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;width:100%;padding:0 18px;border-radius:10px;border:1px solid var(--ln);background:var(--s);color:var(--ink);font-weight:700;text-decoration:none;text-align:center;transition:background .15s,transform .12s}.bt:active{transform:scale(.985)}.bt.p{background:var(--p);border-color:var(--p);color:var(--on)}.bt:disabled{background:var(--s2);border-color:var(--ln);color:var(--mut);cursor:not-allowed}
+.lk{border:0;background:none;padding:0 6px;margin:0 -6px;min-height:44px;color:var(--p);font-weight:600;border-radius:8px}.lk:disabled{color:var(--mut);cursor:default;font-weight:400}
+.rw{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px}.ck{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.ck input{width:24px;height:24px;accent-color:var(--p);margin:0}
+.ot{position:relative;direction:ltr;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.ot span{height:66px;border:1px solid var(--ed);border-radius:12px;background:var(--s);display:grid;place-items:center;font-size:28px;font-weight:700;transition:border-color .15s,box-shadow .15s}.ot input{position:absolute;inset:0;width:100%;height:100%;opacity:.01;border:0;font-size:28px;text-align:left;cursor:text}.ot:focus-within span.cu{border-color:var(--p);box-shadow:0 0 0 2px var(--p)}.ot.x{animation:no .22s 2}.ot.x span{border-color:var(--bad)}
+.ft{text-align:center;border-top:1px solid var(--ln);padding-top:16px;line-height:1.8}
+.iv{background:var(--s);border:1px solid var(--ln);border-radius:14px;padding:6px 18px}.iv div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:10px 0;border-top:1px solid var(--ln)}.iv div:first-child{border:0}
+.ok{width:60px;height:60px;border-radius:50%;background:var(--soft);color:var(--good);display:grid;place-items:center}.ok .ic{width:28px;height:28px;stroke-width:2.2}
+.ml{max-width:680px;width:100%;margin:0 auto;padding:44px 20px;align-self:center}.mh{padding:0 4px 18px}.mh h1{font-size:24px}.mb{background:#fff;color:#0E2A2C;border:1px solid #D9E8E7;border-radius:14px;overflow:hidden}.mt .lg{justify-content:flex-start}.mt .lg svg{fill:#fff}.mt{background:#0F766E;color:#fff;padding:20px 32px}.mc{padding:28px 32px 32px;display:grid;gap:16px}.mc .bt{width:auto;justify-self:start;background:#0F766E;border-color:#0F766E;color:#fff;padding:0 28px}.cd{direction:ltr;justify-self:start;font-size:38px;font-weight:700;letter-spacing:.22em;background:#E0F2F1;color:#0E2A2C;border-radius:12px;padding:10px 18px 10px 26px;line-height:1.5}
+@media(hover:hover){.ib:hover,.pw button:hover{background:var(--soft)}.lk:not(:disabled):hover{background:var(--soft)}.bt:not(.p):not(:disabled):hover{background:var(--s2)}.bt.p:not(:disabled):hover,.mc .bt:hover{background:color-mix(in srgb,var(--p) 88%,#000)}}
+@media(max-height:780px) and (min-width:901px){.wr{gap:14px;padding:0 0 12px}.bd{gap:12px;padding:20px 28px}.fm{padding-block:8px 10px}h1{font-size:22px}.in,.bt{min-height:46px}.pw button{top:3px}.ot span{height:54px}}
+@media(max-width:900px){.fm{padding:8px 16px 24px}.wr{margin:0 auto;padding-top:4px}.bd{padding:22px 18px}.ot{gap:7px}.ot span{height:56px;font-size:24px}.ml{padding:24px 14px;align-self:start}.mt,.mc{padding-inline:20px}.cd{font-size:30px}}
+@media(min-width:2200px) and (min-height:1200px){.a{zoom:1.35;min-height:calc(100vh/1.35)}.fm{min-height:calc(100vh/1.35)}}@media(min-width:3400px) and (min-height:1800px){.a{zoom:2.1;min-height:calc(100vh/2.1)}.fm{min-height:calc(100vh/2.1)}}
+@media(prefers-reduced-motion:reduce){.a *{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/plain" id="tpl">
+<div class="{{ root }}">
+<sc-if value="{{ split }}" hint-placeholder-val="{{ true }}">
+<main class="fm">
+<div class="tp"><span></span><button class="ib" aria-label="الوضع الداكن" aria-pressed="{{ dark }}" onClick="{{ theme }}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a7 7 0 0 0 10 10z"/></svg></button></div>
+<div class="wr"><div class="lg"><svg width="38" height="38" viewBox="0 0 256 256" aria-hidden="true"><path d="M18 134C48 60 156 40 226 92 170 74 84 82 18 134ZM238 122C208 196 100 216 30 164 86 182 172 174 238 122Z"/><path d="M128 84a44 44 0 1 1-.01 0ZM128 110a18 18 0 1 0 .01 0Z" fill-rule="evenodd"/></svg><span>إبصار</span></div>
+
+<sc-if value="{{ vL }}" hint-placeholder-val="{{ true }}"><form class="bd" onSubmit="{{ login }}" novalidate>
+<h1>تسجيل الدخول</h1>
+<sc-if value="{{ bad }}" hint-placeholder-val="{{ false }}"><div class="al" role="alert"><b>البريد الإلكتروني أو كلمة المرور غير صحيحة</b>{{ left }}</div></sc-if>
+<sc-if value="{{ lock }}" hint-placeholder-val="{{ false }}"><div class="al" role="alert"><b>تم إيقاف تسجيل الدخول مؤقتًا</b>حاول مرة أخرى بعد <span dir="ltr">{{ lockT }}</span></div></sc-if>
+<label class="fd"><span>البريد الإلكتروني</span><input id="le" type="email" inputmode="email" autocomplete="username" dir="ltr" style="text-align:right" class="{{ ce }}" value="{{ em }}" onChange="{{ sEm }}"><sc-if value="{{ ee }}" hint-placeholder-val="{{ false }}"><p class="er">أدخل بريدًا إلكترونيًا صحيحًا</p></sc-if></label>
+<div><label class="fl" for="lp">كلمة المرور</label><div class="pw"><input id="lp" type="{{ pt }}" autocomplete="current-password" class="{{ cp }}" dir="ltr" style="text-align:right" value="{{ pw }}" onChange="{{ sPw }}"><button type="button" aria-pressed="{{ show }}" onClick="{{ eye }}">{{ eyeT }}</button></div></div>
+<div class="rw"><label class="ck"><input type="checkbox" checked="{{ rem }}" onChange="{{ sRem }}">تذكرني</label><button type="button" class="lk" onClick="{{ goF }}">نسيت كلمة المرور؟</button></div>
+<button class="bt p" type="submit" disabled="{{ lock }}">تسجيل الدخول</button>
+<p class="ft">ليس لديك حساب؟ <button type="button" class="lk" style="margin:0" onClick="{{ goS }}">إنشاء حساب جديد</button></p></form></sc-if>
+
+<sc-if value="{{ vF }}" hint-placeholder-val="{{ false }}"><form class="bd" onSubmit="{{ sendF }}" novalidate><div><h1>نسيت كلمة المرور؟</h1><p class="m">أدخل بريدك الإلكتروني وسنرسل لك رمز التحقق.</p></div>
+<label class="fd"><span>البريد الإلكتروني</span><input id="fe" ref="{{ fr }}" type="email" inputmode="email" autocomplete="username" dir="ltr" style="text-align:right" class="{{ ce }}" value="{{ em }}" onChange="{{ sEm }}"><sc-if value="{{ ee }}" hint-placeholder-val="{{ false }}"><p class="er">أدخل بريدًا إلكترونيًا صحيحًا</p></sc-if></label>
+<button class="bt p" type="submit">إرسال الرمز</button><p style="text-align:center"><button type="button" class="lk" onClick="{{ goL }}">العودة إلى تسجيل الدخول</button></p></form></sc-if>
+
+<sc-if value="{{ vO }}" hint-placeholder-val="{{ false }}"><form class="bd" onSubmit="{{ check }}" novalidate><div><h1>رمز التحقق</h1><p class="m">أدخل الرمز المرسل إلى <bdi dir="ltr" style="color:var(--ink);font-weight:600">{{ em }}</bdi><button type="button" class="lk" style="margin-inline-start:4px" onClick="{{ back }}">تغيير</button></p></div>
+<div><div class="{{ oc }}"><sc-for list="{{ cells }}" as="c" hint-placeholder-count="6"><span class="{{ c.cls }}" aria-hidden="true">{{ c.d }}</span></sc-for><input id="oc" ref="{{ fr }}" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="الرمز، 6 أرقام" value="{{ code }}" onChange="{{ sCode }}"></div><sc-if value="{{ oe }}" hint-placeholder-val="{{ false }}"><p class="er" role="alert" style="margin-top:10px">{{ oeT }}</p></sc-if></div>
+<button class="bt p" type="submit" disabled="{{ short }}">تأكيد</button>
+<div class="rw" style="justify-content:center"><span class="m">لم يصلك الرمز؟</span><button type="button" class="lk" disabled="{{ wait }}" onClick="{{ resend }}">{{ resT }}</button></div></form></sc-if>
+
+<sc-if value="{{ vN }}" hint-placeholder-val="{{ false }}"><form class="bd" onSubmit="{{ saveN }}" novalidate><h1>تعيين كلمة مرور جديدة</h1>
+<div><label class="fl" for="np">كلمة المرور الجديدة</label><div class="pw"><input id="np" ref="{{ fr }}" type="{{ pt }}" autocomplete="new-password" class="{{ cp }}" dir="ltr" style="text-align:right" value="{{ pw }}" onChange="{{ sPw }}"><button type="button" aria-pressed="{{ show }}" onClick="{{ eye }}">{{ eyeT }}</button></div><p class="{{ hc }}" style="margin-top:5px">{{ hint }}</p></div>
+<button class="bt p" type="submit">حفظ كلمة المرور</button></form></sc-if>
+
+<sc-if value="{{ vI }}" hint-placeholder-val="{{ false }}"><form class="bd" onSubmit="{{ join }}" novalidate><h1>دعوة للانضمام إلى مركز النيل للعيون</h1>
+<div class="iv"><div><span class="m">الدعوة من</span><span>م. محمد الشناوي، مدير العيادة</span></div><div><span class="m">المسمى الوظيفي</span><span>أخصائي عيون</span></div><div><span class="m">البريد الإلكتروني</span><bdi dir="ltr">yasmin.hassan@example.com</bdi></div></div>
+<label class="fd"><span>الاسم</span><input id="in" autocomplete="name" class="{{ cn }}" value="{{ nm }}" onChange="{{ sNm }}"><sc-if value="{{ ne }}" hint-placeholder-val="{{ false }}"><p class="er">أدخل اسمك</p></sc-if></label>
+<div><label class="fl" for="ip">كلمة المرور</label><div class="pw"><input id="ip" type="{{ pt }}" autocomplete="new-password" class="{{ cp }}" dir="ltr" style="text-align:right" value="{{ pw }}" onChange="{{ sPw }}"><button type="button" aria-pressed="{{ show }}" onClick="{{ eye }}">{{ eyeT }}</button></div><p class="{{ hc }}" style="margin-top:5px">{{ hint }}</p></div>
+<button class="bt p" type="submit">قبول الدعوة</button></form></sc-if>
+
+<sc-if value="{{ vE }}" hint-placeholder-val="{{ false }}"><div class="bd"><div><h1>انتهت صلاحية الدعوة</h1><p class="m">يمكنك طلب دعوة جديدة من مركز النيل للعيون.</p></div><button class="bt p" disabled="{{ asked }}" onClick="{{ askNew }}">{{ askT }}</button><button class="bt" onClick="{{ goL }}">تسجيل الدخول</button></div></sc-if>
+
+<sc-if value="{{ vS }}" hint-placeholder-val="{{ false }}"><form class="bd" onSubmit="{{ signup }}" novalidate><h1>إنشاء حساب جديد</h1>
+<label class="fd"><span>الاسم</span><input id="sn" ref="{{ fr }}" autocomplete="name" class="{{ cn }}" value="{{ nm }}" onChange="{{ sNm }}"><sc-if value="{{ ne }}" hint-placeholder-val="{{ false }}"><p class="er">أدخل اسمك</p></sc-if></label>
+<label class="fd"><span>البريد الإلكتروني</span><input id="se" type="email" inputmode="email" autocomplete="username" dir="ltr" style="text-align:right" class="{{ ce }}" value="{{ em }}" onChange="{{ sEm }}"><sc-if value="{{ ee }}" hint-placeholder-val="{{ false }}"><p class="er">أدخل بريدًا إلكترونيًا صحيحًا</p></sc-if></label>
+<div><label class="fl" for="spw">كلمة المرور</label><div class="pw"><input id="spw" type="{{ pt }}" autocomplete="new-password" class="{{ cp }}" dir="ltr" style="text-align:right" value="{{ pw }}" onChange="{{ sPw }}"><button type="button" aria-pressed="{{ show }}" onClick="{{ eye }}">{{ eyeT }}</button></div><p class="{{ hc }}" style="margin-top:5px">{{ hint }}</p></div>
+<button class="bt p" type="submit">إنشاء حساب</button><p class="ft">لديك حساب بالفعل؟ <button type="button" class="lk" style="margin:0" onClick="{{ goL }}">تسجيل الدخول</button></p></form></sc-if>
+
+<sc-if value="{{ vD }}" hint-placeholder-val="{{ false }}"><div class="bd" role="status"><span class="ok"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4 10-10"/></svg></span><div><h1>{{ dn.h }}</h1><p class="m">{{ dn.t }}</p></div><sc-if value="{{ dn.app }}" hint-placeholder-val="{{ true }}"><a class="bt p" href="{{ dn.to }}">متابعة</a></sc-if><sc-if value="{{ dn.log }}" hint-placeholder-val="{{ false }}"><button class="bt p" onClick="{{ goL }}">تسجيل الدخول</button></sc-if></div></sc-if>
+</div></main></sc-if>
+
+<sc-if value="{{ vMI }}" hint-placeholder-val="{{ false }}"><article class="ml"><header class="mh"><h1>دعوة للانضمام إلى مركز النيل للعيون</h1><p class="m">من إبصار <bdi dir="ltr">no-reply@ibsar.example</bdi><br>إلى <bdi dir="ltr">yasmin.hassan@example.com</bdi></p></header><div class="mb"><div class="mt"><div class="lg"><svg width="38" height="38" viewBox="0 0 256 256" aria-hidden="true"><path d="M18 134C48 60 156 40 226 92 170 74 84 82 18 134ZM238 122C208 196 100 216 30 164 86 182 172 174 238 122Z"/><path d="M128 84a44 44 0 1 1-.01 0ZM128 110a18 18 0 1 0 .01 0Z" fill-rule="evenodd"/></svg><span>إبصار</span></div></div><div class="mc"><p style="font-size:18px">مرحبًا د. ياسمين حسن،</p><p>تمت دعوتك للانضمام إلى <b>مركز النيل للعيون</b> على إبصار بصفة أخصائي عيون.</p><button class="bt" onClick="{{ goI }}">قبول الدعوة</button><p style="color:#52696C;font-size:15px">الدعوة صالحة لمدة 7 أيام. إذا لم تكن تتوقع هذه الدعوة، يمكنك تجاهل الرسالة.</p></div></div></article></sc-if>
+
+<sc-if value="{{ vMC }}" hint-placeholder-val="{{ false }}"><article class="ml"><header class="mh"><h1>رمز التحقق <bdi dir="ltr">482915</bdi></h1><p class="m">من إبصار <bdi dir="ltr">no-reply@ibsar.example</bdi><br>إلى <bdi dir="ltr">lina.fawzy@example.com</bdi></p></header><div class="mb"><div class="mt"><div class="lg"><svg width="38" height="38" viewBox="0 0 256 256" aria-hidden="true"><path d="M18 134C48 60 156 40 226 92 170 74 84 82 18 134ZM238 122C208 196 100 216 30 164 86 182 172 174 238 122Z"/><path d="M128 84a44 44 0 1 1-.01 0ZM128 110a18 18 0 1 0 .01 0Z" fill-rule="evenodd"/></svg><span>إبصار</span></div></div><div class="mc"><p>استخدم الرمز التالي لتغيير كلمة المرور:</p><div class="cd">482915</div><p>الرمز صالح لمدة 10 دقائق. لا تشاركه مع أي شخص.</p><p style="color:#52696C;font-size:15px">إذا لم تطلب تغيير كلمة المرور، يمكنك تجاهل هذه الرسالة.</p><button class="bt" onClick="{{ goO }}">إدخال الرمز</button></div></div></article></sc-if>
+</div>
+</script>
+<script type="text/plain" id="logic">
+const MIN = 8, OK = (e) => /^\S+@\S+\.\S+$/.test((e || '').trim()), mm = (s) => String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+class Component extends DCLogic {
+constructor(p) { super(p); this.fr = (el) => { if (el) el.focus({ preventScroll: true }); }; this.state = { v: 'L', why: 'reset', em: '', pw: '', nm: '', rem: false, show: false, tries: 0, bad: false, lock: 0, ee: false, pe: false, ne: false, code: '', oe: '', wait: 0, asked: false, done: 'reset', dark: false, ...START }; }
+componentDidMount() { this.iv = setInterval(() => { const s = this.state; if (s.lock > 0 || s.wait > 0) this.setState({ lock: Math.max(0, s.lock - 1), wait: Math.max(0, s.wait - 1), ...(s.lock === 1 ? { tries: 0 } : {}) }); }, 1000); }
+componentWillUnmount() { clearInterval(this.iv); }
+go(v, u) { this.setState({ v, bad: false, ee: false, pe: false, ne: false, oe: '', show: false, ...u }); }
+verify(code) { if (code === '000000') return this.setState({ oe: 'رمز التحقق غير صحيح', code: '' }); if (this.state.why === 'reset') this.go('N', { pw: '', code: '' }); else this.go('D', { done: 'signup', code: '' }); }
+renderVals() {
+const s = this.state, st = (e, f) => { if (e && e.preventDefault) e.preventDefault(); f(); }, long = s.pw.length >= MIN;
+const inc = (x) => 'in' + (x ? ' x' : '');
+const D = { reset: { h: 'تم تغيير كلمة المرور', t: 'يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة.', log: true }, signup: { h: 'تم إنشاء حسابك', t: 'يمكنك الآن إضافة مرضاك.', app: true }, join: { h: 'مرحبًا ' + (s.nm || ''), t: 'تم انضمامك إلى مركز النيل للعيون.', app: true }, login: { h: 'تم تسجيل الدخول', t: '', app: true } }[s.done];
+return {
+root: 'a' + (s.dark ? ' dk' : '') + (s.v[0] === 'M' ? ' one' : ''), split: s.v[0] !== 'M', dark: s.dark, theme: () => this.setState({ dark: !s.dark }), fr: this.fr,
+vL: s.v === 'L', vF: s.v === 'F', vO: s.v === 'O', vN: s.v === 'N', vI: s.v === 'I', vE: s.v === 'E', vS: s.v === 'S', vD: s.v === 'D', vMI: s.v === 'MI', vMC: s.v === 'MC',
+
+back: () => s.v === 'O' ? this.go(s.why === 'reset' ? 'F' : 'S', { code: '' }) : this.go('L', { pw: '' }),
+em: s.em, pw: s.pw, nm: s.nm, rem: s.rem, sEm: (e) => this.setState({ em: e.target.value, ee: false }), sPw: (e) => this.setState({ pw: e.target.value, pe: false }), sNm: (e) => this.setState({ nm: e.target.value, ne: false }), sRem: () => this.setState({ rem: !s.rem }),
+ce: inc(s.ee || s.bad), cp: inc(s.pe || s.bad), cn: inc(s.ne), ee: s.ee, ne: s.ne, show: s.show, pt: s.show ? 'text' : 'password', eye: () => this.setState({ show: !s.show }), eyeT: s.show ? 'إخفاء' : 'إظهار',
+hint: MIN + ' أحرف على الأقل', hc: s.pe ? 'er' : long ? 'sm good' : 'sm m',
+bad: s.bad && !s.lock, left: s.tries >= 3 ? 'المحاولات المتبقية: ' + (5 - s.tries) : '', lock: s.lock > 0, lockT: mm(s.lock),
+login: (e) => st(e, () => { if (!OK(s.em)) return this.setState({ ee: true }); if (long) return this.go('D', { done: 'login' }); const t = s.tries + 1; this.setState({ tries: t, bad: true, pw: '', lock: t >= 5 ? 900 : 0 }); }),
+goF: () => this.go('F', { why: 'reset' }), goS: () => this.go('S', { why: 'signup', pw: '' }), goL: () => this.go('L', { pw: '' }), goI: () => this.go('I', { nm: 'د. ياسمين حسن', pw: '' }), goO: () => this.go('O', { why: 'reset', em: 'lina.fawzy@example.com', code: '', wait: 60 }),
+sendF: (e) => st(e, () => OK(s.em) ? this.go('O', { why: 'reset', code: '', wait: 60 }) : this.setState({ ee: true })),
+code: s.code, sCode: (e) => { const c = e.target.value.replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 1632).replace(/\D/g, '').slice(0, 6); this.setState({ code: c, oe: '' }); if (c.length === 6 && s.code.length < 6) this.verify(c); }, cells: [0, 1, 2, 3, 4, 5].map((i) => ({ d: s.code[i] || '', cls: i === Math.min(s.code.length, 5) ? 'cu' : '' })), oc: 'ot' + (s.oe ? ' x' : ''), oe: !!s.oe, oeT: s.oe, short: s.code.length < 6, check: (e) => st(e, () => s.code.length === 6 && this.verify(s.code)),
+wait: s.wait > 0, resT: s.wait > 0 ? 'إعادة الإرسال بعد ' + mm(s.wait) : 'إعادة الإرسال', resend: () => this.setState({ wait: 60, code: '', oe: '' }),
+saveN: (e) => st(e, () => long ? this.go('D', { done: 'reset', pw: '', tries: 0, lock: 0 }) : this.setState({ pe: true })),
+join: (e) => st(e, () => s.nm.trim() && long ? this.go('D', { done: 'join' }) : this.setState({ ne: !s.nm.trim(), pe: !long })),
+signup: (e) => st(e, () => s.nm.trim() && OK(s.em) && long ? this.go('O', { code: '', wait: 60 }) : this.setState({ ne: !s.nm.trim(), ee: !OK(s.em), pe: !long })),
+asked: s.asked, askT: s.asked ? 'تم إرسال الطلب' : 'طلب دعوة جديدة', askNew: () => this.setState({ asked: true }),
+dn: { h: D.h, t: D.t, app: !!D.app, log: !!D.log, to: s.done === 'login' && /^admin/.test(s.em) ? 'clinic.html' : 'doctor.html' } };
+}
+}
+</script>
+<script>
+(() => { window.STARTS = {
+  'login': { em: 'lina.fawzy@example.com', pw: 'nile-eye-2026' },
+  'login-wrong': { em: 'lina.fawzy@example.com', bad: true, tries: 3 },
+  'login-locked': { em: 'lina.fawzy@example.com', bad: true, tries: 5, lock: 872 },
+  'forgot': { v: 'F', em: 'lina.fawzy@example.com' },
+  'mail-code': { v: 'MC' },
+  'otp': { v: 'O', em: 'lina.fawzy@example.com', code: '4829', wait: 48 },
+  'otp-wrong': { v: 'O', em: 'lina.fawzy@example.com', oe: 'رمز التحقق غير صحيح', wait: 21 },
+  'new-pass': { v: 'N', pw: 'nile-eye' },
+  'pass-done': { v: 'D', done: 'reset' },
+  'mail-invite': { v: 'MI' },
+  'invite': { v: 'I', nm: 'د. ياسمين حسن', pw: '' },
+  'invite-expired': { v: 'E' },
+  'sign-up': { v: 'S', why: 'signup', nm: 'د. مريم عادل', em: 'mariam.adel@example.com' },
+  'sign-up-done': { v: 'D', done: 'signup' },
+  'login-dark': { em: 'lina.fawzy@example.com', dark: true }
+}; })();
+</script>
+<script src="run.js"></script>
+</body>
+</html>
